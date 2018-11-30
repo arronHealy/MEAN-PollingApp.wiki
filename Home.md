@@ -7,6 +7,17 @@
 ## Services
 * Poll Service
 
+## Poll Service
+* Poll service handles all CRUD operations. Create, Read, Update & Delete of Polls to MongoDB.
+
+* CREATE - Takes Poll from Create Poll Component and uses POST method to pass to DB.
+
+* READ - Passes Polls from DB to List Poll Component uses GET method to retrieve polls.
+
+* UPDATE - List Poll Component has Edit Poll & Submit Poll options both use PUT method to update Polls in DB.
+
+* DELETE - List Poll Component has Delete Poll option passes Poll by Id to DB for DELETE.
+
 ## Components:
 1. Header Component
 2. Home Component
@@ -41,3 +52,14 @@ Home component used for default loaded page mainly used for styling and routing
 * Edit Poll Button - Routes to Edit Poll Component loads selected Poll to Edit
 
 * Delete Poll Button - takes Poll & Poll id and passes to Poll Service for Delete
+
+## Edit Poll Component
+* Edit Poll Component loaded from list polls edit button.
+
+* Loads selected poll into component for editing. loads polls question in question input & loads list of poll options for edit delete.
+
+* Each poll option has edit & delete button for use before submit of new poll.
+
+* Add Poll option Button - add extra poll options if necessary to poll.
+
+* Save new Poll Button -  Once poll edits complete use HTTP PUT method passes to poll service.
